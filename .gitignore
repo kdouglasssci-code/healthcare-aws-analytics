@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+.venv/
+venv/
+env/
+
+# Raw CMS exports can be large and should be downloaded locally.
+data/raw/*.csv
+
+# Local environment files
+.env
+.env.*
